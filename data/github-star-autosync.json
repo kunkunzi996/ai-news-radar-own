@@ -1,31 +1,15 @@
 {
   "version": 2,
-  "ok": true,
-  "outcome": "no_change",
-  "finished_at": "2026-10-16T04:22:14Z",
-  "error_code": "",
-  "workflow_run_id": "38850244679",
+  "ok": false,
+  "outcome": "failed",
+  "finished_at": "2026-12-11T07:35:59Z",
+  "error_code": "github_star_limit_exceeded",
+  "workflow_run_id": "48737625374",
   "workflow_run_attempt": "1",
-  "workflow_head_sha": "0a92e46052afbd3f9b632649f3c10e2a0b142310",
-  "snapshot_complete": true,
-  "snapshot_completed_at": "2026-10-16T04:22:14Z",
+  "workflow_head_sha": "a0e084b5f9199f4ce94d5fc95094978e6e57ff21",
+  "snapshot_complete": false,
+  "snapshot_completed_at": "",
   "purge_state_sha256": "09c3ba195373b4dbd1988e83975a975a17ca4d504d64580a41e37806d193af71",
   "pending_absent_repo_ids": [],
-  "confirmed_absent_repo_ids": [
-    "1219719583",
-    "1246386725",
-    "1276562170"
-  ],
-  "account_id": 284580915,
-  "account_login": "kunkunzi996",
-  "starred_count": 39,
-  "private_skipped_count": 0,
-  "summary": {
-    "added": [],
-    "disabled": [],
-    "re_enabled": [],
-    "adopted": [],
-    "renamed": [],
-    "skipped_manual_disabled": []
-  }
+  "confirmed_absent_repo_ids": []
 }
