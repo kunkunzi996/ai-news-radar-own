@@ -183,11 +183,11 @@ AIHOT_API_WINDOW = "24h"
 AIHOT_API_TAKE = 100
 AIHOT_API_MAX_PAGES = 5
 AIHOT_API_UA = f"{BROWSER_UA} aihot-skill/0.2.0 AI-News-Radar/0.7"
-AIHOT_FEED_URL = "https://aihot.virxact.com/feed.xml"
+AIHOT_FEED_URL = "https://aihot.news/feed.xml"
 AIHOT_FALLBACK_FEED_URLS = (
-    "https://aihot.virxact.com/rss.xml",
-    "https://aihot.virxact.com/feed",
-    "https://aihot.virxact.com/feed/daily.xml",
+    "https://aihot.news/rss.xml",
+    "https://aihot.news/feed",
+    "https://aihot.news/feed/daily.xml",
 )
 FOLLOW_BUILDERS_FEED_BASE = "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main"
 HN_ALGOLIA_URL = "https://hn.algolia.com/api/v1/search_by_date"
